@@ -1,0 +1,4 @@
+* text=auto
+# cmd.exe wymaga końców linii CRLF
+*.cmd text eol=crlf
+*.ico binary

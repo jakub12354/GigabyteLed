@@ -1,0 +1,17 @@
+# zbudowane programy (powstają przez build.cmd)
+/GigabyteLed.exe
+/GigabyteLedConfig.exe
+*.pdb
+
+# pliki tworzone w czasie działania
+GigabyteLed.ini
+GigabyteLed.ini.tmp
+GigabyteLed.log
+GigabyteLed.status
+GigabyteLed.status.tmp
+
+# pliki pośrednie kompilacji .NET
+bin/
+obj/
+.vs/
+*.user
